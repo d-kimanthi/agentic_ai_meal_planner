@@ -1,0 +1,17 @@
+[project]
+name = "agentic-ai-meal-planner"
+version = "0.1.0"
+description = "Agentic AI meal planner workflow"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "openai>=1.40.0",
+  "pydantic>=2.7.0"
+]
+
+[project.scripts]
+meal-planner = "meal_planner.cli:main"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
